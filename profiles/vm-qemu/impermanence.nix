@@ -35,5 +35,12 @@
         mode = "0700";
       }
     ];
+
+    files = [
+      {
+        path = "/etc/machine-id";
+        mode = "0644";
+      }
+    ];
   };
 }
