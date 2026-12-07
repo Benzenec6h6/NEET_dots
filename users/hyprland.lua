@@ -26,5 +26,8 @@ local mainMod = "SUPER"
 -- ターミナル起動 (Super + Enter)
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("kitty"))
 
+-- flatpakの検証用
+hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("flatpak run org.gnome.gitlab.wwarner.Solitaire"))
+
 -- 終了 (Super + M)
 hl.bind(mainMod .. " + M", hl.dsp.exit())
