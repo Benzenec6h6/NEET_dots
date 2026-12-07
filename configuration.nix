@@ -55,4 +55,9 @@
 
   neet.security.privileges.backend = "doas";
   neet.security.oo7.enable = true;
+
+  services.flatpak = {
+    enable = true;
+    packages = ["org.gnome.gitlab.wwarner.Solitaire"];
+  };
 }
