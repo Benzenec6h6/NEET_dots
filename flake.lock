@@ -2,11 +2,11 @@
   "nodes": {
     "neet-os": {
       "locked": {
-        "lastModified": 1796723462,
-        "narHash": "sha256-EZHHcsW8zzzebI5pAFWX6uykB+54ujQ8og5kRgDTD8E=",
+        "lastModified": 1796748294,
+        "narHash": "sha256-aLLYGGUCOtGQzkbc4SbG8VokQ73VeVOB0JiIUGsJUaI=",
         "owner": "Benzenec6h6",
         "repo": "NEET_OS",
-        "rev": "33096ce189f73c01f3657f651f97ea3510371ad6",
+        "rev": "653f412bd2c0ca0292ac31a18ab0cc8f3a2268de",
         "type": "github"
       },
       "original": {

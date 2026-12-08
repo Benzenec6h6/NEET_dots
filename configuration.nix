@@ -14,7 +14,7 @@
   ];
 
   services.nix-daemon.package = pkgs.lix;
-  services.iwd.enable = true;
+  networking.iwd.enable = true;
   services.sshguard = {
     enable = false;
     whitelist = [];
