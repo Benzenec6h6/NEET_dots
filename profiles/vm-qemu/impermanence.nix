@@ -3,6 +3,12 @@
     enable = true;
     persistPath = "/persist";
     directories = [
+      {
+        path = "/var/lib/flatpak";
+        user = "root";
+        group = "root";
+        mode = "0755";
+      }
       # 1. セキュアブート鍵 (秘密鍵が含まれるため、root 専用で他者閲覧禁止)
       {
         path = "/var/lib/sbctl";
