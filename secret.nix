@@ -24,7 +24,7 @@
     "root-password-hash" = {
       file = ./secrets/root-password-hash.age;
     };
-    "user-password-hash" = {
+    "neet-password-hash" = {
       file = ./secrets/neet-password-hash.age;
     };
   };
