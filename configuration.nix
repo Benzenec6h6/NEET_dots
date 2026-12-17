@@ -34,8 +34,8 @@
   neet.security.secrets.tools.enable = true;
   #boot.kernel.sysctl."vm.max_map_count" = 262144;
   #boot.secureBoot.enable = true;
-  #boot.loader.limine.enable = true;
-  boot.loader.efistub.enable = true;
+  boot.loader.limine.enable = true;
+  #boot.loader.efistub.enable = true;
   boot.uki.enable = true;
   programs.coreutils.package = pkgs.uutils-coreutils-noprefix;
   programs.wireplumber.enable = true;
